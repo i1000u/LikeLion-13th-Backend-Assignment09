@@ -19,7 +19,8 @@ public enum SuccessCode {
     TEAM_FIND_ALL_SUCCESS(HttpStatus.OK,"모든 팀 정보 조회 성공"),
     TEAM_FIND_PLAYERLIST(HttpStatus.OK,"팀 내 소속 선수 조회 성공"),
     TEAM_UPDATE_SUCCESS(HttpStatus.OK, "팀 정보 수정 성공"),
-    TEAM_DELETE_SUCCESS(HttpStatus.OK, "해당 팀 해체");
+    TEAM_DELETE_SUCCESS(HttpStatus.OK, "해당 팀 해체"),
+    KOSIS_DATA_FOUND_SUCCESS(HttpStatus.OK,"API 조회 성공!");
 
     private final HttpStatus httpStatus;
     private final String message;
